@@ -1,0 +1,5 @@
+pandas
+kafka-python
+pyspark
+psycopg2-binary
+opensearch-py
